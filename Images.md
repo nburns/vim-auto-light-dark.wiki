@@ -1,1 +1,1 @@
-![images/system-prefs.png]
+[[images/system-prefs.png]]
